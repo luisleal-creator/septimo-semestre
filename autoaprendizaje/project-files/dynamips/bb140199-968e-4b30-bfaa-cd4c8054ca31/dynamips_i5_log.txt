@@ -1,0 +1,60 @@
+Apr 16 17:22:42.827 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+Apr 16 17:22:42.828 HYPERVISOR: Started on IP = localhost, TCP port = 63627.
+Apr 16 17:22:43.305 HYPERVISOR: exec_cmd: hypervisor version 
+Apr 16 17:22:43.306 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\Luizl\OneDrive\Escritorio\Luis\septimo semestre\banda ancha\autoaprendizaje\project-files\dynamips 
+Apr 16 17:22:43.306 GENERAL: working_dir=C:\Users\Luizl\OneDrive\Escritorio\Luis\septimo semestre\banda ancha\autoaprendizaje\project-files\dynamips
+Apr 16 17:22:43.306 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\Luizl\OneDrive\Escritorio\Luis\septimo semestre\banda ancha\autoaprendizaje\project-files\dynamips\5b395b30-00ba-48f4-8db8-7c44af062ac1 
+Apr 16 17:22:43.306 GENERAL: working_dir=C:\Users\Luizl\OneDrive\Escritorio\Luis\septimo semestre\banda ancha\autoaprendizaje\project-files\dynamips\5b395b30-00ba-48f4-8db8-7c44af062ac1
+Apr 16 17:22:43.306 HYPERVISOR: exec_cmd: vm create R8 8 c7200 
+Apr 16 17:22:43.309 VM: VM R8 created.
+Apr 16 17:22:43.309 HYPERVISOR: exec_cmd: vm set_con_tcp_port R8 5007 
+Apr 16 17:22:43.311 HYPERVISOR: exec_cmd: c7200 get_mac_addr R8 
+Apr 16 17:22:43.311 HYPERVISOR: exec_cmd: vm get_status R8 
+Apr 16 17:22:43.311 HYPERVISOR: exec_cmd: vm slot_add_binding R8 0 0 C7200-IO-FE 
+Apr 16 17:22:43.312 HYPERVISOR: exec_cmd: vm set_disk0 R8 0 
+Apr 16 17:22:43.312 HYPERVISOR: exec_cmd: vm set_exec_area R8 64 
+Apr 16 17:22:43.312 HYPERVISOR: exec_cmd: vm set_ios R8 C:/Users/Luizl/GNS3/images/IOS/c7200-jk9s-mz.124-13b.image 
+Apr 16 17:22:43.316 HYPERVISOR: exec_cmd: c7200 set_mac_addr R8 ca08.2fdc.0000 
+Apr 16 17:22:43.316 HYPERVISOR: exec_cmd: vm set_nvram R8 512 
+Apr 16 17:22:43.318 HYPERVISOR: exec_cmd: vm set_ram R8 512 
+Apr 16 17:22:43.318 HYPERVISOR: exec_cmd: vm get_status R8 
+Apr 16 17:22:43.318 HYPERVISOR: exec_cmd: vm slot_add_binding R8 1 0 PA-A1 
+Apr 16 17:22:43.320 HYPERVISOR: exec_cmd: vm get_status R8 
+Apr 16 17:22:43.320 HYPERVISOR: exec_cmd: vm slot_add_binding R8 2 0 PA-FE-TX 
+Apr 16 17:22:43.320 HYPERVISOR: exec_cmd: vm get_status R8 
+Apr 16 17:22:43.320 HYPERVISOR: exec_cmd: vm slot_add_binding R8 3 0 PA-2FE-TX 
+Apr 16 17:22:43.322 HYPERVISOR: exec_cmd: vm get_status R8 
+Apr 16 17:22:43.322 HYPERVISOR: exec_cmd: vm slot_add_binding R8 4 0 PA-POS-OC3 
+Apr 16 17:22:43.322 HYPERVISOR: exec_cmd: vm get_status R8 
+Apr 16 17:22:43.322 HYPERVISOR: exec_cmd: vm slot_add_binding R8 5 0 PA-POS-OC3 
+Apr 16 17:22:52.575 HYPERVISOR: exec_cmd: nio create_udp udp-51421412-5983-4078-8b6b-1194976d3d94 10046 127.0.0.1 10047 
+Apr 16 17:22:53.416 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R8 4 0 udp-51421412-5983-4078-8b6b-1194976d3d94 
+Apr 16 17:22:53.419 HYPERVISOR: exec_cmd: vm get_status R8 
+Apr 16 17:22:53.510 HYPERVISOR: exec_cmd: nio create_udp udp-aff3b28b-a8db-4441-9ed0-ad6d1372087f 10050 127.0.0.1 10051 
+Apr 16 17:22:53.514 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R8 5 0 udp-aff3b28b-a8db-4441-9ed0-ad6d1372087f 
+Apr 16 17:22:53.514 HYPERVISOR: exec_cmd: vm get_status R8 
+Apr 16 17:22:56.126 HYPERVISOR: exec_cmd: nio create_udp udp-1292493a-6070-4ce7-8996-af389cd8528a 10086 127.0.0.1 10087 
+Apr 16 17:22:56.130 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R8 0 0 udp-1292493a-6070-4ce7-8996-af389cd8528a 
+Apr 16 17:22:56.134 HYPERVISOR: exec_cmd: vm get_status R8 
+Apr 16 20:55:38.048 HYPERVISOR: exec_cmd: vm set_ghost_status R8 2 
+Apr 16 20:55:38.052 HYPERVISOR: exec_cmd: vm set_ghost_file R8 C:\Users\Luizl\OneDrive\Escritorio\Luis\septimo semestre\banda ancha\autoaprendizaje\project-files\dynamips\c7200-jk9s-mz.124-13b.image-512.ghost 
+Apr 16 20:55:38.052 HYPERVISOR: exec_cmd: vm get_status R8 
+Apr 16 20:55:38.054 HYPERVISOR: exec_cmd: vm set_config R8 configs\i8_startup-config.cfg 
+Apr 16 20:55:38.056 HYPERVISOR: exec_cmd: vm start R8 
+Apr 16 20:56:08.385 HYPERVISOR: exec_cmd: vm extract_config R8 
+Apr 16 21:50:35.426 HYPERVISOR: exec_cmd: vm set_ios R8 C:/Users/Luizl/GNS3/images/IOS/c7200-jk9s-mz.124-13b.image 
+Apr 16 22:27:33.020 HYPERVISOR: exec_cmd: vm set_ios R8 C:/Users/Luizl/GNS3/images/IOS/c7200-jk9s-mz.124-13b.image 
+Apr 16 22:31:26.290 HYPERVISOR: exec_cmd: vm set_ios R8 C:/Users/Luizl/GNS3/images/IOS/c7200-jk9s-mz.124-13b.image 
+Apr 16 22:34:09.158 HYPERVISOR: exec_cmd: vm set_ios R8 C:/Users/Luizl/GNS3/images/IOS/c7200-jk9s-mz.124-13b.image 
+Apr 16 23:31:11.453 HYPERVISOR: exec_cmd: vm extract_config R8 
+Apr 16 23:31:28.673 HYPERVISOR: exec_cmd: vm get_status R8 
+Apr 16 23:31:28.673 HYPERVISOR: exec_cmd: vm stop R8 
+Apr 16 23:31:28.829 VM: VM R8 shutdown.
+Apr 16 23:31:28.831 HYPERVISOR: exec_cmd: vm extract_config R8 
+Apr 16 23:31:30.197 HYPERVISOR: exec_cmd: vm get_status R8 
+Apr 16 23:31:30.198 HYPERVISOR: exec_cmd: vm extract_config R8 
+Apr 16 23:31:30.201 HYPERVISOR: exec_cmd: vm delete R8 
+Apr 16 23:31:30.201 VM: VM R8 destroyed.
+Apr 16 23:31:30.203 HYPERVISOR: exec_cmd: hypervisor stop 
+Apr 16 23:31:30.458 HYPERVISOR: Stopped.
+Apr 16 23:31:30.458 GENERAL: reset done.

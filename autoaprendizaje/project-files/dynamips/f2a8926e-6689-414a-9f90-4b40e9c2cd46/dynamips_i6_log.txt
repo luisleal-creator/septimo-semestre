@@ -1,0 +1,57 @@
+Apr 16 17:22:43.419 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+Apr 16 17:22:43.419 HYPERVISOR: Started on IP = localhost, TCP port = 63630.
+Apr 16 17:22:43.950 HYPERVISOR: exec_cmd: hypervisor version 
+Apr 16 17:22:43.954 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\Luizl\OneDrive\Escritorio\Luis\septimo semestre\banda ancha\autoaprendizaje\project-files\dynamips 
+Apr 16 17:22:43.954 GENERAL: working_dir=C:\Users\Luizl\OneDrive\Escritorio\Luis\septimo semestre\banda ancha\autoaprendizaje\project-files\dynamips
+Apr 16 17:22:43.954 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\Luizl\OneDrive\Escritorio\Luis\septimo semestre\banda ancha\autoaprendizaje\project-files\dynamips\21d1650b-e666-41ef-bd84-2e1074d912ae 
+Apr 16 17:22:43.956 GENERAL: working_dir=C:\Users\Luizl\OneDrive\Escritorio\Luis\septimo semestre\banda ancha\autoaprendizaje\project-files\dynamips\21d1650b-e666-41ef-bd84-2e1074d912ae
+Apr 16 17:22:43.956 HYPERVISOR: exec_cmd: vm create R9 9 c7200 
+Apr 16 17:22:43.961 VM: VM R9 created.
+Apr 16 17:22:43.963 HYPERVISOR: exec_cmd: vm set_con_tcp_port R9 5008 
+Apr 16 17:22:43.963 HYPERVISOR: exec_cmd: c7200 get_mac_addr R9 
+Apr 16 17:22:43.963 HYPERVISOR: exec_cmd: vm get_status R9 
+Apr 16 17:22:43.964 HYPERVISOR: exec_cmd: vm slot_add_binding R9 0 0 C7200-IO-FE 
+Apr 16 17:22:43.964 HYPERVISOR: exec_cmd: vm set_disk0 R9 0 
+Apr 16 17:22:43.969 HYPERVISOR: exec_cmd: vm set_exec_area R9 64 
+Apr 16 17:22:43.971 HYPERVISOR: exec_cmd: vm set_ios R9 C:/Users/Luizl/GNS3/images/IOS/c7200-jk9s-mz.124-13b.image 
+Apr 16 17:22:43.973 HYPERVISOR: exec_cmd: c7200 set_mac_addr R9 ca09.7378.0000 
+Apr 16 17:22:43.974 HYPERVISOR: exec_cmd: vm set_nvram R9 512 
+Apr 16 17:22:43.975 HYPERVISOR: exec_cmd: vm set_ram R9 512 
+Apr 16 17:22:43.977 HYPERVISOR: exec_cmd: vm get_status R9 
+Apr 16 17:22:43.977 HYPERVISOR: exec_cmd: vm slot_add_binding R9 1 0 PA-A1 
+Apr 16 17:22:43.980 HYPERVISOR: exec_cmd: vm get_status R9 
+Apr 16 17:22:43.980 HYPERVISOR: exec_cmd: vm slot_add_binding R9 2 0 PA-FE-TX 
+Apr 16 17:22:43.980 HYPERVISOR: exec_cmd: vm get_status R9 
+Apr 16 17:22:43.982 HYPERVISOR: exec_cmd: vm slot_add_binding R9 3 0 PA-2FE-TX 
+Apr 16 17:22:43.982 HYPERVISOR: exec_cmd: vm get_status R9 
+Apr 16 17:22:43.984 HYPERVISOR: exec_cmd: vm slot_add_binding R9 4 0 PA-POS-OC3 
+Apr 16 17:22:43.985 HYPERVISOR: exec_cmd: vm get_status R9 
+Apr 16 17:22:43.985 HYPERVISOR: exec_cmd: vm slot_add_binding R9 5 0 PA-POS-OC3 
+Apr 16 17:22:53.525 HYPERVISOR: exec_cmd: nio create_udp udp-e3bec575-f4cf-4340-9131-c33efe2fe993 10052 127.0.0.1 10053 
+Apr 16 17:22:54.382 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R9 4 0 udp-e3bec575-f4cf-4340-9131-c33efe2fe993 
+Apr 16 17:22:54.382 HYPERVISOR: exec_cmd: vm get_status R9 
+Apr 16 17:22:54.475 HYPERVISOR: exec_cmd: nio create_udp udp-c4ab9e14-78eb-4e91-9e11-49ffeb68e733 10056 127.0.0.1 10057 
+Apr 16 17:22:54.482 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R9 5 0 udp-c4ab9e14-78eb-4e91-9e11-49ffeb68e733 
+Apr 16 17:22:54.482 HYPERVISOR: exec_cmd: vm get_status R9 
+Apr 16 20:55:38.054 HYPERVISOR: exec_cmd: vm set_ghost_status R9 2 
+Apr 16 20:55:38.056 HYPERVISOR: exec_cmd: vm set_ghost_file R9 C:\Users\Luizl\OneDrive\Escritorio\Luis\septimo semestre\banda ancha\autoaprendizaje\project-files\dynamips\c7200-jk9s-mz.124-13b.image-512.ghost 
+Apr 16 20:55:38.056 HYPERVISOR: exec_cmd: vm get_status R9 
+Apr 16 20:55:38.056 HYPERVISOR: exec_cmd: vm set_config R9 configs\i9_startup-config.cfg 
+Apr 16 20:55:38.060 HYPERVISOR: exec_cmd: vm start R9 
+Apr 16 20:56:08.384 HYPERVISOR: exec_cmd: vm extract_config R9 
+Apr 16 21:50:34.316 HYPERVISOR: exec_cmd: vm set_ios R9 C:/Users/Luizl/GNS3/images/IOS/c7200-jk9s-mz.124-13b.image 
+Apr 16 21:50:38.354 HYPERVISOR: exec_cmd: vm set_ios R9 C:/Users/Luizl/GNS3/images/IOS/c7200-jk9s-mz.124-13b.image 
+Apr 16 22:27:34.756 HYPERVISOR: exec_cmd: vm set_ios R9 C:/Users/Luizl/GNS3/images/IOS/c7200-jk9s-mz.124-13b.image 
+Apr 16 22:31:34.785 HYPERVISOR: exec_cmd: vm set_ios R9 C:/Users/Luizl/GNS3/images/IOS/c7200-jk9s-mz.124-13b.image 
+Apr 16 23:31:11.588 HYPERVISOR: exec_cmd: vm extract_config R9 
+Apr 16 23:31:28.678 HYPERVISOR: exec_cmd: vm get_status R9 
+Apr 16 23:31:28.679 HYPERVISOR: exec_cmd: vm stop R9 
+Apr 16 23:31:28.829 VM: VM R9 shutdown.
+Apr 16 23:31:28.833 HYPERVISOR: exec_cmd: vm extract_config R9 
+Apr 16 23:31:30.413 HYPERVISOR: exec_cmd: vm get_status R9 
+Apr 16 23:31:30.414 HYPERVISOR: exec_cmd: vm extract_config R9 
+Apr 16 23:31:30.415 HYPERVISOR: exec_cmd: vm delete R9 
+Apr 16 23:31:30.416 VM: VM R9 destroyed.
+Apr 16 23:31:30.418 HYPERVISOR: exec_cmd: hypervisor stop 
+Apr 16 23:31:30.925 HYPERVISOR: Stopped.
+Apr 16 23:31:30.926 GENERAL: reset done.
